@@ -5,7 +5,7 @@ edition = "2021"
 authors = ["Pavlos Karakalidis <pkarakal@pkarakal.com>"]
 
 [workspace]
-members = ["aoc2023", "aoc2024", "aoc2025", "common"]
+members = ["aoc2023", "aoc2024", "aoc2025", "aoc2026", "common"]
 
 [dependencies]
 clap = { version = "4.4.10", features = ["default", "derive"] }
@@ -14,4 +14,5 @@ serde_json = { version = "1.0.108" }
 aoc2023 = {path = "aoc2023"}
 aoc2024 = {path = "aoc2024"}
 aoc2025 = {path = "aoc2025"}
+aoc2026 = {path = "aoc2026"}
 common = {path = "common"}

@@ -46,6 +46,7 @@ fn get_solutions_for_year<'a>(year: u32) -> Vec<&'a dyn Solution> {
         2023 => aoc2023::ALL.to_vec(),
         2024 => aoc2024::ALL.to_vec(),
         2025 => aoc2025::ALL.to_vec(),
+        2026 => aoc2026::ALL.to_vec(),
         _ => unimplemented!(),
     }
 }
