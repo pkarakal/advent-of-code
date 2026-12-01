@@ -25,7 +25,9 @@ impl Solution for Day5 {
     fn part_two(&self, input: &str) -> Answer {
         let RangeResult { seeds, mappings } = parse(input);
         let seed_ranges = seeds
-            .chunks_exact(2)
+            .as_chunks::<2>()
+            .0
+            .iter()
             .flat_map(|chunk| chunk[0]..chunk[0] + chunk[1])
             .collect::<Vec<_>>();
 
