@@ -9,6 +9,7 @@ pub enum Answer {
     U32(u32),
     U64(u64),
     USize(usize),
+    I64Tup(i64, i64),
 }
 
 impl From<u16> for Answer {
@@ -41,6 +42,12 @@ impl From<u64> for Answer {
     }
 }
 
+impl From<(i64, i64)> for Answer {
+    fn from(tup: (i64, i64)) -> Self {
+        Self::I64Tup(tup.0, tup.1)
+    }
+}
+
 impl Display for Answer {
     fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {
         match self {
@@ -49,6 +56,7 @@ impl Display for Answer {
             Answer::U64(n) => write!(f, "{n}"),
             Answer::I64(n) => write!(f, "{n}"),
             Answer::U16(n) => write!(f, "{n}"),
+            Answer::I64Tup(n1, n2) => write!(f, "({n1}, {n2})"),
         }
     }
 }
